@@ -1,0 +1,12 @@
+gsap.from("nav",{
+    y:-150,
+    duration:0.5,
+    delay:0.4,
+    opacity:1,
+})
+gsap.from(".header",{
+    y:300,
+    opacity:0,
+    duration:2,
+    delay:0.3
+})
